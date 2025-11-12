@@ -161,5 +161,6 @@ def build_digital_twin():
     return jsonify(wall_countours)
 
 if __name__ == '__main__':
+    print(f"Flask MAX_CONTENT_LENGTH is set to: {app.config['MAX_CONTENT_LENGTH']} bytes")
     app.run(host='0.0.0.0', port=5050, debug=True)
 

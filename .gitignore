@@ -2,6 +2,7 @@ data
 .venv
 experiments
 models
+sample_floorplans
 
 net/runs
 net/sample_nets
