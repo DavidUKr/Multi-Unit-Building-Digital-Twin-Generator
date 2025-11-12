@@ -9,4 +9,6 @@ net/sample_nets
 net/checkpoints
 net/output
 
+train_data
+
 *.prof
