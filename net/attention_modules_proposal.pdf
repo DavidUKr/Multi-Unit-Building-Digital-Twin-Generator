@@ -1,0 +1,237 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 4843 >>
+stream
+BT
+/F1 12 Tf
+14 TL
+72 760 Td
+(Project Proposal: Integrating Attention Modules into NET Architecture) Tj
+T*
+(Blueprint Backend - Neural Network Enhancement) Tj
+T*
+(Date: November 13, 2025) Tj
+T*
+() Tj
+T*
+(Executive Summary) Tj
+T*
+(This proposal outlines a plan to enhance the existing NET model architecture by incorporating) Tj
+T*
+(attention mechanisms across key components.) Tj
+T*
+() Tj
+T*
+(Attention modules will improve the model's ability to focus on salient spatial and temporal) Tj
+T*
+(patterns, yielding more robust performance on downstream tasks managed within the Blueprint) Tj
+T*
+(backend.) Tj
+T*
+() Tj
+T*
+(Objectives) Tj
+T*
+(Design and implement attention layers tailored to the current NET architecture within the `net`) Tj
+T*
+(module.) Tj
+T*
+() Tj
+T*
+(Quantitatively evaluate performance gains on benchmark datasets and production-like scenarios.) Tj
+T*
+() Tj
+T*
+(Establish a maintainable training and inference pipeline that supports attention-enabled) Tj
+T*
+(models.) Tj
+T*
+() Tj
+T*
+(Current Architecture Overview) Tj
+T*
+(The existing NET stack leverages graph convolutional modules \(`graph.py`\), multi-temporal) Tj
+T*
+(feature state machines \(`mtfsm.py`\), and specialized training utilities \(`train.py`\).) Tj
+T*
+() Tj
+T*
+(While these modules extract multi-scale representations, the architecture relies on uniform) Tj
+T*
+(weighting of intermediate features, limiting adaptability to complex spatial layouts.) Tj
+T*
+() Tj
+T*
+(Proposed Attention Integration) Tj
+T*
+(Incorporate self-attention blocks within the spatial graph modules to dynamically weight) Tj
+T*
+(neighborhood features.) Tj
+T*
+() Tj
+T*
+(Augment temporal modeling via cross-frame attention that captures long-range dependencies in) Tj
+T*
+(`mtfsm.py`.) Tj
+T*
+() Tj
+T*
+(Introduce lightweight channel attention within convolutional pipelines to recalibrate feature) Tj
+T*
+(responses without excessive computational overhead.) Tj
+T*
+() Tj
+T*
+(Implement gated residual connections to stabilize training when attention scores vary) Tj
+T*
+(significantly.) Tj
+T*
+() Tj
+T*
+(Methodology) Tj
+T*
+(Benchmark existing baselines to capture current accuracy, convergence characteristics, and) Tj
+T*
+(resource profiles.) Tj
+T*
+() Tj
+T*
+(Prototype attention layers in isolated notebooks \(`train.ipynb`\) before integrating into) Tj
+T*
+(production-ready modules.) Tj
+T*
+() Tj
+T*
+(Refactor data loaders in `dataset.py` to optionally emit attention masks and positional) Tj
+T*
+(encodings.) Tj
+T*
+() Tj
+T*
+(Employ ablation studies to determine the contribution of each attention component.) Tj
+T*
+() Tj
+T*
+(Deliverables) Tj
+T*
+(Updated model code within `net` supporting configurable attention modules.) Tj
+T*
+() Tj
+T*
+(Training scripts and configuration files enabling reproducible experiments with and without) Tj
+T*
+(attention.) Tj
+T*
+() Tj
+T*
+(Comprehensive evaluation report covering quantitative metrics, qualitative analyses, and) Tj
+T*
+(resource utilization.) Tj
+T*
+() Tj
+T*
+(Documentation detailing integration steps, hyperparameters, and operational guidelines.) Tj
+T*
+() Tj
+T*
+(Timeline) Tj
+T*
+(Phase 1 \(Week 1-2\): Requirements validation, baseline benchmarking, and design specification) Tj
+T*
+(for attention integrations.) Tj
+T*
+() Tj
+T*
+(Phase 2 \(Week 3-5\): Implementation of attention modules, incremental integration, and) Tj
+T*
+(preliminary testing.) Tj
+T*
+() Tj
+T*
+(Phase 3 \(Week 6-7\): Extensive experimentation, hyperparameter tuning, and ablation studies.) Tj
+T*
+() Tj
+T*
+(Phase 4 \(Week 8\): Final evaluations, documentation, and deployment readiness activities.) Tj
+T*
+() Tj
+T*
+(Resource Needs) Tj
+T*
+(Engineering time from the core NET maintainers and ML researchers for design and review.) Tj
+T*
+() Tj
+T*
+(Compute resources comparable to current training clusters, with contingency for additional) Tj
+T*
+(attention layers.) Tj
+T*
+() Tj
+T*
+(Support from MLOps to update monitoring, logging, and deployment artifacts.) Tj
+T*
+() Tj
+T*
+(Risks and Mitigations) Tj
+T*
+(Risk: Increased model complexity could lead to training instability. Mitigation: Introduce) Tj
+T*
+(gradient clipping, gated residuals, and controlled initialization.) Tj
+T*
+() Tj
+T*
+(Risk: Higher inference latency due to attention computations. Mitigation: Explore sparse) Tj
+T*
+(attention, pruning, and mixed-precision inference.) Tj
+T*
+() Tj
+T*
+(Risk: Integration overhead across scripts. Mitigation: Maintain modular interfaces and thorough) Tj
+T*
+(unit tests within `test.py`.) Tj
+T*
+() Tj
+T*
+(Success Criteria) Tj
+T*
+(Demonstrate statistically significant accuracy improvements on target datasets at parity) Tj
+T*
+(compute budget.) Tj
+T*
+() Tj
+T*
+(Maintain or improve production latency targets through optimized attention configurations.) Tj
+T*
+() Tj
+T*
+(Deliver full documentation and handoff materials enabling ongoing maintenance by the Blueprint) Tj
+T*
+(backend team.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000005136 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+5206
+%%EOF
