@@ -20,9 +20,9 @@ import graph as g
 net = model.get_model()
 net.eval()
 
-test_epoch=130
+test_epoch=10
 test_image=21
-models_folder=True
+models_folder=False
 
 device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
 

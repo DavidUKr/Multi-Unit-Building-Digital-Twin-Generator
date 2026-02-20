@@ -20,8 +20,8 @@ alpha=0.5
 lr=5e-4
 weight_decay=2e-5
 dropout=0
-batch_size = 2
-num_epochs = 100
+batch_size = 1
+num_epochs = 10
 
 # torch.cuda.empty_cache()
 
@@ -134,7 +134,7 @@ def train(resume_from_epoch=None):
     test_loader= DataLoader(test_dataset, batch_size=1, shuffle=False)
 
     print("Start training")
-    writer = SummaryWriter("runs/mtfsm_val_run1")
+    writer = SummaryWriter("runs/att_run1")
     # writer.add_graph(net, train_dataset.__getitem__(0)[0].unsqueeze(0))
     writer.add_scalar('alpha', alpha, 0)
     writer.add_scalar('lr', lr, 0)
@@ -185,7 +185,7 @@ def train(resume_from_epoch=None):
         
         if (epoch) % 10 == 0: #Validation at 10th epoch
             try:
-                checkpoint_path = f'checkpoints/att/trained_model_ep{epoch}.pth'
+                checkpoint_path = f'checkpoints/trained_model_ep{epoch}.pth'
                 print(f"Saving checkpoint to {checkpoint_path}")
                 torch.save({
                     'epoch': epoch,
